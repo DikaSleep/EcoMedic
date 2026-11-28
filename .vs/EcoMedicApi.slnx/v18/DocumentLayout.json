@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\controllers\\wastecontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\controllers\\wastecontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\models\\wasterecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\models\\wasterecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|c:\\andika latihan\\ecomedic\\ecomedicapi\\ecomedicapi\\data\\ecocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{81948D4F-4669-487F-8060-600203A0DD9B}|EcoMedicApi\\EcoMedicApi.csproj|solutionrelative:ecomedicapi\\data\\ecocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Models\\Doctor.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Models\\Doctor.cs",
+              "RelativeToolTip": "EcoMedicApi\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:44:29.92Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "EcoMedicApi\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T07:11:00.496Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WasteControllercs.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Controllers\\WasteControllercs.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Controllers\\WasteControllercs.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Controllers\\WasteControllercs.cs",
+              "RelativeToolTip": "EcoMedicApi\\Controllers\\WasteControllercs.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:55:09.484Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "EcoMedicApi\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:40:43.86Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Models\\Category.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Models\\Category.cs",
+              "RelativeToolTip": "EcoMedicApi\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:40:20.693Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WasteRecord.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Models\\WasteRecord.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Models\\WasteRecord.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Models\\WasteRecord.cs",
+              "RelativeToolTip": "EcoMedicApi\\Models\\WasteRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:40:19.112Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Models\\User.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Models\\User.cs",
+              "RelativeToolTip": "EcoMedicApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:30:05.311Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "EcoMedicApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwCsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:20:51.171Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EcoContext.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Data\\EcoContext.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Data\\EcoContext.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Data\\EcoContext.cs",
+              "RelativeToolTip": "EcoMedicApi\\Data\\EcoContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:16:49.306Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\appsettings.json",
+              "RelativeDocumentMoniker": "EcoMedicApi\\appsettings.json",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\appsettings.json",
+              "RelativeToolTip": "EcoMedicApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-28T06:10:12.641Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Program.cs",
+              "RelativeDocumentMoniker": "EcoMedicApi\\Program.cs",
+              "ToolTip": "C:\\Andika Latihan\\EcoMedic\\EcoMedicApi\\EcoMedicApi\\Program.cs",
+              "RelativeToolTip": "EcoMedicApi\\Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T06:09:54.124Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

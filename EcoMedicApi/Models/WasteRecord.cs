@@ -1,0 +1,23 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace EcoMedicApi.Models;
+
+public partial class WasteRecord
+{
+    public int WasteId { get; set; }
+
+    public int UserId { get; set; }
+
+    public int CategoryId { get; set; }
+
+    public string WasteName { get; set; } = null!;
+
+    public decimal Weight { get; set; }
+
+    public DateTime? CreatedAt { get; set; }
+
+    public virtual Category Category { get; set; } = null!;
+
+    public virtual User User { get; set; } = null!;
+}
